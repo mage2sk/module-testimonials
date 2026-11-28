@@ -6,6 +6,8 @@ The module adds a custom frontend router for the testimonial URLs, an admin menu
 
 Product page: [kishansavaliya.com/magento-2-testimonials.html](https://kishansavaliya.com/magento-2-testimonials.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Testimonial records with customer name, email, job title, company, image path, 1 to 5 star rating, title, full content, short excerpt, URL key, status (Pending, Approved, Rejected), featured flag, sort order, store ID, meta title and meta description.
