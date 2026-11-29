@@ -25,13 +25,13 @@ class DataProvider extends AbstractDataProvider
     {
         if (!empty($this->loadedData)) return $this->loadedData;
         foreach ($this->collection->getItems() as $item) {
-            $this->loadedData[$item->getId()] = $item->getData();
+            $this->loadedData[$item->getId() ?? ''] = $item->getData();
         }
         $data = $this->dataPersistor->get('panth_testimonial_category');
         if (!empty($data)) {
             $item = $this->collection->getNewEmptyItem();
             $item->setData($data);
-            $this->loadedData[$item->getId()] = $item->getData();
+            $this->loadedData[$item->getId() ?? ''] = $item->getData();
             $this->dataPersistor->clear('panth_testimonial_category');
         }
         return $this->loadedData;

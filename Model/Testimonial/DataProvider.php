@@ -32,14 +32,14 @@ class DataProvider extends AbstractDataProvider
 
         $items = $this->collection->getItems();
         foreach ($items as $item) {
-            $this->loadedData[$item->getId()] = $item->getData();
+            $this->loadedData[$item->getId() ?? ''] = $item->getData();
         }
 
         $data = $this->dataPersistor->get('panth_testimonial');
         if (!empty($data)) {
             $item = $this->collection->getNewEmptyItem();
             $item->setData($data);
-            $this->loadedData[$item->getId()] = $item->getData();
+            $this->loadedData[$item->getId() ?? ''] = $item->getData();
             $this->dataPersistor->clear('panth_testimonial');
         }
 
