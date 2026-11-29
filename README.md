@@ -225,6 +225,10 @@ The tables `panth_testimonial` and `panth_testimonial_category` and the `panth_t
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-testimonials/issues](https://github.com/mage2sk/module-testimonials/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) covers installation, configuration, managing testimonials and categories in the admin, the storefront pages, the slider widget, structured data, the submission form and troubleshooting.
