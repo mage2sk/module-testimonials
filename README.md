@@ -221,7 +221,7 @@ The tables `panth_testimonial` and `panth_testimonial_category` and the `panth_t
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-testimonials.html](https://kishansavaliya.com/magento-2-testimonials.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-testimonials/issues](https://github.com/mage2sk/module-testimonials/issues)
 
